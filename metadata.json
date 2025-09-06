@@ -1,0 +1,5 @@
+{
+  "name": "Copy of PDF to Excel Converter",
+  "description": "An intelligent web application that converts PDF files into structured Excel (CSV) format using Gemini AI. Simply upload your PDF, and the tool will analyze its content, extract tabular data, and provide a downloadable CSV file, ready for use in any spreadsheet software.",
+  "requestFramePermissions": []
+}
